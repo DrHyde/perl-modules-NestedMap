@@ -1,8 +1,10 @@
 use ExtUtils::MakeMaker;
 WriteMakefile(
 		NAME	=> 'NestedMap',
-    META_MERGE => {
+    META_ADD => {
         license => 'open_source',
+},
+META_MERGE => {
         resources => {
 	    repository => 'https://github.com/DrHyde/perl-modules-NestedMap',
 	    bugtracker => 'https://github.com/DrHyde/perl-modules-NestedMap/issues'
